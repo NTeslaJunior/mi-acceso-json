@@ -2,6 +2,6 @@
   "version": "1.0",
   "usuarios_sin_version": ["mcelestino"],
   "usuarios_administradores": ["mcelestino"],
-  "usuarios_obl_exc": ["mcelestino","msaenz"],
-  "usuarios_gerentes": ["mcelestino","msaenz"]
+  "usuarios_obl_exc": [],
+  "usuarios_gerentes": []
 }
