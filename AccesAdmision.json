@@ -1,5 +1,5 @@
 {
   "version": "2.0",
   "usuarios_sin_version": ["mcelestino"],
-  "usuarios_administradores": []
+  "usuarios_administradores": ["mcelestino"]
 }
